@@ -21,9 +21,10 @@
 </p>
 
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Ismailabdullahi1/Ismailabdullahi1/main/assets/languages.svg" alt="Programming Languages">
-</p>
+## MOST USED LANGUAGES
+
+<!-- LANGUAGES-START -->
+<!-- LANGUAGES-END -->
 
 ---
 

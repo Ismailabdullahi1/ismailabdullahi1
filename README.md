@@ -25,7 +25,7 @@
 
 <p align="center">
 <!-- LANGUAGES-START -->
-<img src="https://raw.githubusercontent.com/Ismailabdullahi1/Ismailabdullahi1/main/assets/languages.svg" alt="Programming Languages">
+![GitHub Language Statistics](https://raw.githubusercontent.com/Ismailabdullahi1/Ismailabdullahi1/main/assets/languages.svg)
 <!-- LANGUAGES-END -->
 </p>
 

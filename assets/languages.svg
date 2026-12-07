@@ -3,28 +3,28 @@
 <text x="25" y="38" fill="#e6edf3" font-family="Arial, sans-serif" font-size="19" font-weight="600">Most Used Languages</text>
 <text x="25" y="62" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">Public and private repositories, excluding PHP</text>
 <rect x="25" y="78" width="550" height="9" rx="5" fill="#30363d"/>
-<rect x="25.00" y="78" width="266.54" height="9" fill="#3178c6"/>
-<rect x="291.54" y="78" width="101.00" height="9" fill="#8b949e"/>
-<rect x="392.54" y="78" width="78.35" height="9" fill="#f1e05a"/>
-<rect x="470.90" y="78" width="67.10" height="9" fill="#663399"/>
-<rect x="538.00" y="78" width="17.83" height="9" fill="#e34c26"/>
-<rect x="555.83" y="78" width="7.01" height="9" fill="#41b883"/>
+<rect x="25.00" y="78" width="266.64" height="9" fill="#3178c6"/>
+<rect x="291.64" y="78" width="101.04" height="9" fill="#8b949e"/>
+<rect x="392.68" y="78" width="78.23" height="9" fill="#f1e05a"/>
+<rect x="470.92" y="78" width="67.07" height="9" fill="#663399"/>
+<rect x="537.99" y="78" width="17.84" height="9" fill="#e34c26"/>
+<rect x="555.82" y="78" width="7.01" height="9" fill="#41b883"/>
 <rect x="562.83" y="78" width="5.39" height="9" fill="#178600"/>
 <rect x="568.22" y="78" width="3.38" height="9" fill="#b07219"/>
 <rect x="571.60" y="78" width="2.36" height="9" fill="#3572A5"/>
 <rect x="573.96" y="78" width="0.48" height="9" fill="#8b949e"/>
 <circle cx="31" cy="114" r="5" fill="#3178c6"/>
 <text x="46" y="119" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">TypeScript</text>
-<text x="575" y="119" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">48.46%</text>
+<text x="575" y="119" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">48.48%</text>
 <circle cx="31" cy="157" r="5" fill="#8b949e"/>
 <text x="46" y="162" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">Hack</text>
-<text x="575" y="162" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">18.36%</text>
+<text x="575" y="162" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">18.37%</text>
 <circle cx="31" cy="200" r="5" fill="#f1e05a"/>
 <text x="46" y="205" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">JavaScript</text>
-<text x="575" y="205" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">14.25%</text>
+<text x="575" y="205" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">14.22%</text>
 <circle cx="31" cy="243" r="5" fill="#663399"/>
 <text x="46" y="248" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">CSS</text>
-<text x="575" y="248" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">12.20%</text>
+<text x="575" y="248" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">12.19%</text>
 <circle cx="31" cy="286" r="5" fill="#e34c26"/>
 <text x="46" y="291" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">HTML</text>
 <text x="575" y="291" fill="#e6edf3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600">3.24%</text>

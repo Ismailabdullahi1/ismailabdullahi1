@@ -25,7 +25,7 @@
 
 <p align="center">
 <!-- LANGUAGES-START -->
-![GitHub Language Statistics](https://raw.githubusercontent.com/Ismailabdullahi1/Ismailabdullahi1/main/assets/languages.svg)
+<img src="https://raw.githubusercontent.com/Ismailabdullahi1/Ismailabdullahi1/main/assets/languages.svg" alt="Most Used Languages" />
 <!-- LANGUAGES-END -->
 </p>
 

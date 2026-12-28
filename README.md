@@ -23,13 +23,13 @@
 
 ## MOST USED LANGUAGES
 
-<p align="center">
+<div align="center">
+
 <!-- LANGUAGES-START -->
 ![GitHub Language Statistics](https://raw.githubusercontent.com/Ismailabdullahi1/Ismailabdullahi1/main/assets/languages.svg)
 <!-- LANGUAGES-END -->
-</p>
 
----
+</div>
 
 
 
